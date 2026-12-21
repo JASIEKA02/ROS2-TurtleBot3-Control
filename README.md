@@ -23,56 +23,19 @@ The project was developed as part of an academic course on robotics and ROS 2 sy
 
 ## System Architecture
 
-+----------------------+
-
-| User Input          |
-
-| (/clicked_point)    |
-
-+----------+-----------+
-
+```
+User Input (/clicked_point)
 |
-
 v
-
-+------------------------------+
-
-| Click Control Node   |
-
-| (turtlebot_control)  |
-
-|                      |
-
-| Logic:               |
-
-| y > 0 -> forward     |
-
-| y < 0 -> backward    |
-
-+--------------+---------------+
-
+Click Control Node (turtlebot_control)
+y > 0 -> forward; y < 0 -> backward
 |
-
 v
-
-+------------------------------+
-
-| /cmd_vel (Twist)     |
-
-+--------------+---------------+
-
+/cmd_vel (Twist)
 |
-
 v
-
-+------------------------------+
-
-| TurtleBot3 Simulation |
-
-| (Gazebo, headless)    |
-
-+------------------------------+
-
+TurtleBot3 Simulation (Gazebo, headless)
+```
 
 ---
 
