@@ -16,7 +16,7 @@ setup(
     zip_safe=True,
     maintainer='root',
     maintainer_email='root@todo.todo',
-    description='TODO: Package description',
+    description='ROS 2 node for controlling a simulated TurtleBot3 from clicked points.',
     license='TODO: License declaration',
     extras_require={
         'test': [
